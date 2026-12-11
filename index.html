@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mind Island — a visual second brain</title>
+
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="app"></div>
+<div id="loading">Growing your island…</div>
+
+<div id="hud">
+  <div class="card">
+    <h1>Mind Island</h1>
+    <div class="sub">A visual second brain. Click objects in the cabin or glowing thoughts in the sky.</div>
+  </div>
+  <div class="card row">
+    <button id="bInside">🏠 Cabin</button>
+    <button id="bBrain">🧠 Brain view</button>
+    <button id="bTour">▶ Tour</button>
+  </div>
+  <div class="card">
+    <input id="search" list="nodeList" placeholder="Search thoughts…  (Enter)">
+    <datalist id="nodeList"></datalist>
+    <div id="legend" style="margin-top:8px"></div>
+  </div>
+</div>
+
+<aside id="panel" class="card hidden">
+  <button id="close" title="Close">×</button>
+  <div><span id="pGroup" class="chip"></span></div>
+  <h2 id="pTitle" contenteditable="true" spellcheck="false"></h2>
+  <textarea id="pBody" placeholder="Write anything…"></textarea>
+  <div class="sub">Connected thoughts</div>
+  <div id="pLinks"></div>
+  <form id="addForm" class="row" style="flex-wrap:nowrap">
+    <input id="addInput" placeholder="Add a linked thought…">
+    <button type="submit">＋</button>
+  </form>
+</aside>
+
+<div id="caption">drag to orbit · scroll to zoom · click to explore</div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
