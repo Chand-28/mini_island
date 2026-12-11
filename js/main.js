@@ -203,7 +203,7 @@ const island = new THREE.Group(); scene.add(island);
       sphere(.07 * s, '#ffffff', x + Math.cos(a) * r * s, 1 * s + Math.sqrt(Math.max(0, .49 - r * r * .9)) * s, z + Math.sin(a) * r * s, island);
     }
   };
-  mush(5.8, 6, 2.2, '#9b6bff'); mush(7.4, 7, .9, '#e8443a'); mush(-7, 6.8, 1, '#e8443a'); mush(-2.8, 8.6, .8, '#e8443a'); mush(6.5, -6.5, 1.2, '#ff7ad9');
+mush(2.6, -8.4, 2.2, '#9b6bff'); mush(7.4, 7, .9, '#e8443a'); mush(-7, 6.8, 1, '#e8443a'); mush(-2.8, 8.6, .8, '#e8443a'); mush(6.5, -6.5, 1.2, '#ff7ad9');
 
   /* flowers + grass tufts */
   for (let i = 0; i < 90; i++) {
